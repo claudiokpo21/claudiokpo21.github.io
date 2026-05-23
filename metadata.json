@@ -1,0 +1,6 @@
+{
+  "name": "Leonidas Adventure",
+  "description": "Una divertida aventura interactiva en la sabana junto a Leonidas y Chanchito, diseñada con interfaz táctil 3D infantil, minijuego de carrera, mapas y personalización de personajes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
